@@ -1,6 +1,14 @@
 # 🔐 MERN Authentication System
 
-A complete, production-ready authentication system built with the MERN stack. Features user registration, login, JWT-based protected routes, and a clean dashboard — all styled with plain CSS modules (no Tailwind).
+A production-ready authentication system built using the MERN Stack (MongoDB, Express, React, Node.js).
+This project demonstrates secure user authentication with JWT, protected routes, persistent login sessions, and a modern React dashboard.
+
+---
+
+## 🌐 Live Demo
+
+Frontend (Vercel): https://mern-auth-jade-phi.vercel.app
+Backend API (Render): https://mern-auth-rn2p.onrender.com
 
 ---
 
@@ -232,6 +240,13 @@ Frontend  →  Store token in localStorage
 
 ---
 
-## 👤 Author
+## 👨‍💻 Author
 
-Built as a portfolio project demonstrating full-stack MERN authentication.
+JayaStack
+
+Built as a full-stack portfolio project to demonstrate production-level MERN authentication and deployment workflow.
+
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
